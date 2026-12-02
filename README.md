@@ -1,15 +1,15 @@
 # Student Portal
 
-Student Portal is a web application for managing student information and grades. Users can create and update records, find students quickly, and view a summary of their progress.
+Keeping student records in scattered spreadsheets gets messy fast. Student Portal keeps them in one place, so you can find any student in seconds and see how the class is doing at a glance.
 
-## Features
+## What you can do
 
-- Add, view, edit, and delete student records
-- Search students by name or student ID
-- Sort records by name, ID, or grade
-- View total students, average grade, and passing students
-- Validate entries and prevent duplicate student IDs
-- Use a responsive layout on desktop and mobile
+- **Manage records:** add, view, edit and delete students
+- **Find students fast:** search by name or student ID
+- **Sort** by name, ID or grade
+- **See the big picture:** total students, average grade and how many are passing
+- **No bad data:** entries are validated and duplicate student IDs are blocked
+- **Use it anywhere:** works on desktop and mobile
 
 ## Tech Stack
 
@@ -33,3 +33,11 @@ The app starts with fictional sample records. Demo changes are stored in your br
 ## Setup and Testing
 
 See the [setup guide](docs/setup.md) for MySQL configuration, Docker deployment, and test commands.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
+
+---
+
+[GitHub](https://github.com/lorris02) • [Portfolio](https://jonathanilori.com/) • [Email](mailto:ilorijonathan947@gmail.com)
