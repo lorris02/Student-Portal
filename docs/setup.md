@@ -5,7 +5,7 @@
 Requires PHP 8.3+ with sessions and PDO.
 
 ```bash
-php -S localhost:8080 -t Php_files/Assignment_1
+php -S localhost:8080 -t app
 ```
 
 Open http://localhost:8080/view.php. The default mode is demo. Changes last for the browser session and are not shared with other visitors. Restore sample records resets that session only.

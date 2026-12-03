@@ -15,7 +15,7 @@ jobs:
         run: docker build -t portal-test .
       - name: Check PHP syntax and validation
         run: |
-          docker run --rm -v "$PWD:/app" -w /app --entrypoint sh portal-test -c 'find Php_files tests -name "*.php" -exec php -l {} \; && php tests/run.php'
+          docker run --rm -v "$PWD:/app" -w /app --entrypoint sh portal-test -c 'find app tests -name "*.php" -exec php -l {} \; && php tests/run.php'
       - name: Start demo on Render-style port
         run: |
           docker run -d --name portal-demo -e PORT=10000 -p 127.0.0.1:8080:10000 portal-test
