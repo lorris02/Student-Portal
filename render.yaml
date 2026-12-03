@@ -4,8 +4,8 @@ services:
     runtime: docker
     plan: free
     region: ohio
-    repo: https://github.com/lorris02/COMP-1006-STUDENT-PORTAL
-    branch: student-portal-improvements
+    repo: https://github.com/lorris02/Student-Portal
+    branch: main
     dockerfilePath: ./Dockerfile
     dockerContext: .
     healthCheckPath: /view.php
