@@ -2,6 +2,8 @@
 
 Keeping student records in scattered spreadsheets gets messy fast. Student Portal keeps them in one place, so you can find any student in seconds and see how the class is doing at a glance.
 
+![Student Portal records page with class stats and the student directory](docs/screenshot.png)
+
 ## What you can do
 
 - **Manage records:** add, view, edit and delete students
