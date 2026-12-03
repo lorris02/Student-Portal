@@ -1,6 +1,6 @@
 <?php
-require __DIR__ . '/../Php_files/Assignment_1/validate.php';
-require __DIR__ . '/../Php_files/Assignment_1/crud.php';
+require __DIR__ . '/../app/validate.php';
+require __DIR__ . '/../app/crud.php';
 putenv('APP_MODE=demo');
 $_SESSION = [];
 $checks = 0;

@@ -23,7 +23,7 @@ Student Portal is a web application for managing student information and grades.
 With PHP 8.3 or newer installed, run this command from the project folder:
 
 ```bash
-php -S localhost:8080 -t Php_files/Assignment_1
+php -S localhost:8080 -t app
 ```
 
 Open [Student Portal](http://localhost:8080/view.php) in your browser.
